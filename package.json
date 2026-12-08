@@ -1,0 +1,16 @@
+{
+  "name": "ninja-saga-private-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ninja Saga private server with Node.js AMF gateway and static SWF asset server",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "build": "node --check server/index.js && node --check server/amf.js && node --check server/chardata.js && node --check server/assetclone.js && node --check server/stub.js && node --check server/harga.js && node --check server/petdata.js && node --check server/bloodlinedata.js",
+    "lint": "node --check server/index.js && node --check server/amf.js && node --check server/chardata.js && node --check server/assetclone.js && node --check server/stub.js && node --check server/harga.js && node --check server/petdata.js && node --check server/bloodlinedata.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

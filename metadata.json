@@ -1,0 +1,5 @@
+{
+  "name": "Ninja Saga Private Server",
+  "description": "Local Node.js AMF gateway and static SWF asset server for Ninja Saga.",
+  "requestFramePermissions": []
+}
